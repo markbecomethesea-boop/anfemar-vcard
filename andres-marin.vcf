@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Marín López;Andrés Felipe;;;
+FN:Andrés Marín
+ORG:ANFEMAR
+TITLE:Director General · IA & Marketing Estratégico
+TEL;TYPE=CELL,VOICE:+34685015007
+EMAIL;TYPE=WORK:info@anfemar.com
+URL:https://anfemar.com
+ADR;TYPE=WORK:;;Madrid;;;;España
+NOTE:IA & Marketing Estratégico para PYMEs · Diagnóstico 360° en 14 días con roadmap 30/60/90.
+PHOTO;VALUE=URI:https://anfemar.com/andres/andres.jpg
+X-SOCIALPROFILE;type=linkedin:https://linkedin.com/in/andresfelipemarinlopez
+END:VCARD
